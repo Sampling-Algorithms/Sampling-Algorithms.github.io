@@ -13,13 +13,6 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-# Include category folders whose leading underscores would otherwise make
-# Jekyll treat them as private source directories.
-include:
-  - _tools/_basics
-  - _tools/_mcmcs
-  - _tools/_advanced
-
 # Markdown settings
 markdown: kramdown
 kramdown:
@@ -28,36 +21,20 @@ kramdown:
 
 # Collections
 collections:
-  tutorials:
-    output: true
-    permalink: /:collection/:name
-
-# Defaults
-defaults:
-  - scope:
-      path: ""
-      type: "posts"
-    values:
-      layout: "post"
-      author: "Joel & Charlesquin"
-  - scope:
-      path: ""
-    values:
-      layout: "default"
-
-# Add this to your _config.yml
-collections:
   start:
     output: true
     permalink: /start/:name/
   tools:
     output: true
     permalink: /tools/:path/
+  soon:
+    output: true
+    permalink: /soon/:name/
   tutorials:
     output: true
     permalink: /:collection/:name
 
-# Defaults for the new collection
+# Default layouts
 defaults:
   - scope:
       path: ""
@@ -71,6 +48,16 @@ defaults:
     values:
       layout: "post"
       author: "Joel & Charlesquin"
+  - scope:
+      path: ""
+      type: "tools"
+    values:
+      layout: "tool"
+  - scope:
+      path: ""
+      type: "soon"
+    values:
+      layout: "default"
   - scope:
       path: ""
     values:
