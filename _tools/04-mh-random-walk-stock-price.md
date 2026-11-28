@@ -6,4 +6,4 @@ icon: "📈"
 permalink: /tools/_basics/04-mh-random-walk-stock-price/
 ---
 
-{% include_relative _basics/04-mh-random-walk-stock-price.md %}
+{% include_relative basics/04-mh-random-walk-stock-price.md %}

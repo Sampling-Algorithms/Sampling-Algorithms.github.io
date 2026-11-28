@@ -85,6 +85,7 @@ PLATFORMS
 DEPENDENCIES
   jekyll
   jekyll-feed
+  jekyll-seo-tag
   jekyll-theme-cayman
   kramdown
   kramdown-parser-gfm
