@@ -1,9 +1,14 @@
+---
+title: "Metropolis Hastings"
+description: "A notebook tutorial on Bayesian financial modelling with random-walk Metropolis-Hastings."
+order: 1
+icon: "📈"
+---
+
 <div class="notebook-links" aria-label="Notebook links">
   <a class="notebook-link" href="https://github.com/Sampling-Algorithms/Sampling-Algorithms.github.io/raw/refs/heads/main/_notebooks/MH_random_walk_stock_price.ipynb" download target="_blank" rel="noopener">Download notebook (.ipynb)</a>
   <a class="notebook-link" href="https://colab.research.google.com/github/Sampling-Algorithms/Sampling-Algorithms.github.io/blob/main/_notebooks/MH_random_walk_stock_price.ipynb" target="_blank" rel="noopener">Open in Google Colab</a>
 </div>
-
-<p class="notebook-source-note">Rendered from <code>_notebooks/MH_random_walk_stock_price.ipynb</code> on the <code>main</code> branch.</p>
 
 ## **Application of Random-Walk Metropolis–Hastings to Financial Modelling**
 In this notebook, we illustrates how Metropolis-Hastings (MH) algorithm can be used to estimate unknown parameters of a financial model and quantify uncertainty about future stock prices. 
